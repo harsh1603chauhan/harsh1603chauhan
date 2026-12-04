@@ -1,27 +1,30 @@
-\<div align="center">
+<div align="center">
 
-# 👋 Hi, I'm Harsh Vardhan Singh Chauhan
+<h1>👋 Hi, I'm Harsh Vardhan Singh Chauhan</h1>
 
-### 🤖 Robotics Software Developer | Embedded Systems | Full Stack Developer
+<h3>🤖 Robotics Software Developer | Embedded Systems | Full Stack Developer</h3>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Robotics+Systems;Exploring+ROS+%26+Embedded+Systems;Developing+Scalable+Software+Solutions;Turning+Ideas+Into+Real+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+Robotics+Systems;Exploring+ROS+%26+Embedded+Systems;Developing+Scalable+Software+Solutions;Turning+Ideas+Into+Real+Projects)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Robotics+Systems;Exploring+ROS+%26+Embedded+Systems;Developing+Scalable+Software+Solutions;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
 
-\<br>
+<br><br>
 
-\<a href="[https://www.linkedin.com/in/harshvardhansingh-chauhan16/](https://www.linkedin.com/in/harshvardhansingh-chauhan16/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
-\</a>
-\<a href="[https://leetcode.com/\_Harsh_16/](https://leetcode.com/_Harsh_16/)">
-\<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" alt="LeetCode"/>
-\</a>
-\<a href="mailto\:harshchauhan16032004\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-\</a>
-\<a href="[https://github.com/harsh1603chauhan](https://github.com/harsh1603chauhan)">
-\<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github)" alt="GitHub"/>
-\</a>
+<a href="https://www.linkedin.com/in/harshvardhansingh-chauhan16/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
 
-\</div>
+<a href="https://leetcode.com/_Harsh_16/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" alt="LeetCode"/>
+</a>
+
+<a href="mailto:harshchauhan16032004@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://github.com/harsh1603chauhan">
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+
+</div>
 
 ---
 
@@ -38,7 +41,7 @@ I enjoy working at the intersection of hardware and software, developing intelli
 - 💻 **Development:** MERN Stack, React, Next.js, Node.js and Database Management.
 - 🎯 **Career Focus:** Robotics Software Engineer, Embedded Software Engineer and Graduate Engineer Trainee.
 - 📍 **Location:** India.
-- 📫 **Email:** [harshchauhan16032004@gmail.com](mailto\:harshchauhan16032004@gmail.com)
+- 📫 **Email:** [harshchauhan16032004@gmail.com](mailto:harshchauhan16032004@gmail.com)
 
 ---
 
@@ -46,15 +49,19 @@ I enjoy working at the intersection of hardware and software, developing intelli
 
 ### 💻 Programming Languages
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=cpp,c,python,java,js,php,html,css](https://skillicons.dev/icons?i=cpp,c,python,java,js,php,html,css)" alt="Programming Languages"/>
-\</div>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,c,python,java,js,php,html,css" alt="Programming Languages"/>
+
+</div>
 
 ### 🤖 Robotics & Embedded Systems
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi,linux](https://skillicons.dev/icons?i=arduino,raspberrypi,linux)" alt="Robotics and Embedded Systems"/>
-\</div>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux" alt="Robotics and Embedded Systems"/>
+
+</div>
 
 **Additional Technologies:**
 
@@ -62,21 +69,27 @@ ROS, ROS 2, ESP32, MicroPython, Arduino IDE, Tinkercad, Wokwi, Microcontrollers,
 
 ### 🌐 Web Development
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,mysql,postgres,tailwind,bootstrap,redux](https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,mysql,postgres,tailwind,bootstrap,redux)" alt="Web Development"/>
-\</div>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,mysql,postgres,tailwind,bootstrap,redux" alt="Web Development"/>
+
+</div>
 
 ### 🔧 Developer Tools & Platforms
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel,netlify,figma](https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel,netlify,figma)" alt="Developer Tools"/>
-\</div>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman,vercel,netlify,figma" alt="Developer Tools"/>
+
+</div>
 
 ### 📊 Data Science & Machine Learning
 
-\<div align="left">
-\<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow](https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow)" alt="Data Science"/>
-\</div>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow" alt="Data Science"/>
+
+</div>
 
 ---
 
@@ -115,66 +128,74 @@ ROS, ROS 2, ESP32, MicroPython, Arduino IDE, Tinkercad, Wokwi, Microcontrollers,
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/harsh1603chauhan](https://github.com/harsh1603chauhan)">
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=harsh1603chauhan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=harsh1603chauhan\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
-\</a>
+<a href="https://github.com/harsh1603chauhan">
 
-\<a href="[https://github.com/harsh1603chauhan](https://github.com/harsh1603chauhan)">
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harsh1603chauhan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=harsh1603chauhan\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-\</a>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=harsh1603chauhan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics"/>
 
-\<br>\<br>
+</a>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=harsh1603chauhan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=harsh1603chauhan\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
+<a href="https://github.com/harsh1603chauhan">
 
-\</div>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh1603chauhan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+</a>
+
+<br><br>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=harsh1603chauhan&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=harsh1603chauhan&theme=tokyonight&no-frame=true&column=6](https://github-profile-trophy.vercel.app/?username=harsh1603chauhan\&theme=tokyonight\&no-frame=true\&column=6)" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=harsh1603chauhan&theme=tokyonight&no-frame=true&column=6" alt="GitHub Trophies"/>
 
-\</div>
+</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=harsh1603chauhan&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=harsh1603chauhan\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harsh1603chauhan&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
 
-\</div>
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://www.linkedin.com/in/harshvardhansingh-chauhan16/](https://www.linkedin.com/in/harshvardhansingh-chauhan16/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
+<a href="https://www.linkedin.com/in/harshvardhansingh-chauhan16/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<a href="[https://www.youtube.com/@factexz16](https://www.youtube.com/@factexz16)">
-\<img src="[https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube"/>
-\</a>
+<a href="https://www.youtube.com/@factexz16">
+<img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
 
-\<a href="[https://leetcode.com/\_Harsh_16/](https://leetcode.com/_Harsh_16/)"> \<img src="[https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/> \</a>
+<a href="https://leetcode.com/_Harsh_16/">
+<img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
 
-\<a href="mailto\:harshchauhan16032004\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
+<a href="mailto:harshchauhan16032004@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-\<br>\<br>
+<br><br>
 
-\<img src="[https://komarev.com/ghpvc/?username=harsh1603chauhan&label=Profile%20Views&color=00D9FF&style=flat](https://komarev.com/ghpvc/?username=harsh1603chauhan\&label=Profile%20Views\&color=00D9FF\&style=flat)" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=harsh1603chauhan&label=Profile%20Views&color=00D9FF&style=flat" alt="Profile Views"/>
 
-\<br>\<br>
+<br><br>
 
-### 💡 "Building today what the future will run on."
+<h3>💡 "Building today what the future will run on."</h3>
 
-\</div>
+</div>

@@ -1,5 +1,46 @@
 # 💫 About Me:
-<div align="center"><br>  <h1>Hi 👋, I'm Harsh Vardhan Singh Chauhan</h1><br>  <h3>Robotics Software Developer & B.Tech CSE Graduate</h3><br><br>  <a href="https://git.io/typing-svg"><br>    <img src="https://herokuapp.com" alt="Typing SVG" /><br>  </a><br><br>  <p><br>    <a href="https://www.linkedin.com/in/harshvardhansingh-chauhan16/"><br>      <img src="https://shields.io" alt="LinkedIn" /><br>    </a><br>    <a href="https://leetcode.com/_Harsh_16/"><br>      <img src="https://shields.io" alt="LeetCode" /><br>    </a><br>    <a href="mailto:harshchauhan16032004@gmail.com"><br>      <img src="https://shields.io" alt="Email" /><br>    </a><br>  </p><br></div><br><br>---<br><br>### 👨‍💻 About Me<br><br>I am a **B.Tech Computer Science & Engineering graduate** with **1.5+ years of hands-on experience** building, debugging, and mentoring end-to-end robotics and embedded systems projects. My work bridges low-level hardware integration with modern software engineering.<br><br>- 🤖 **Current Focus:** Autonomous Mobile Robots (AMRs), ROS / ROS 2 navigation pipelines, and sensor-actuator integration.<br>- ⚙️ **Core Strengths:** Production C++ & Python development, Linux environments, microcontrollers (ESP32, Arduino, Raspberry Pi), and Data Structures & Algorithms.<br>- 🎯 **Career Goal:** Targeting **Robotics Software Engineer** and **Graduate Engineer Trainee (GET)** roles in warehouse automation and industrial robotics.<br>- 📫 **Reach me at:** [harshchauhan16032004@gmail.com](mailto:harshchauhan16032004@gmail.com)<br><br>---<br><br>### 🛠️ Tech Stack & Tools<br><br>#### **Languages**<br><p><br>  <img src="https://shields.io" alt="C++" /><br>  <img src="https://shields.io" alt="C" /><br>  <img src="https://shields.io" alt="Python" /><br>  <img src="https://shields.io" alt="JavaScript" /><br>  <img src="https://shields.io" alt="HTML5" /><br>  <img src="https://shields.io" alt="CSS3" /><br></p><br><br>#### **Robotics, Embedded & OS**<br><p><br>  <img src="https://shields.io" alt="ROS" /><br>  <img src="https://shields.io" alt="Linux" /><br>  <img src="https://shields.io" alt="Arduino" /><br>  <img src="https://shields.io" alt="Raspberry Pi" /><br>  <img src="https://shields.io" alt="ESP32" /><br></p><br><br>#### **Developer Tools**<br><p><br>  <img src="https://shields.io" alt="Git" /><br>  <img src="https://shields.io" alt="Docker" /><br>  <img src="https://shields.io" alt="CMake" /><br>  <img src="https://shields.io" alt="VS Code" /><br></p><br><br>---<br><br>### 🚀 Featured Robotics Projects<br>*(Update these placeholders with your actual repository links)*<br><br>- **[Autonomous Mobile Robot (AMR) Navigation](#)** — Simulated a differential-drive robot in Gazebo using ROS 2 Nav2, LiDAR SLAM, and custom C++ obstacle-avoidance nodes.<br>- **[Multi-Sensor Telemetry & Control Pipeline](#)** — Built a real-time hardware-software interface integrating IMU, ultrasonic sensors, and motor drivers over UART/I2C.<br><br>---<br><br>### 📊 GitHub Analytics<br><br><div align="center"><br>  <img height="180" src="https://vercel.app" alt="GitHub Stats" /><br>  <img height="180" src="https://vercel.app" alt="Top Languages" /><br></div><br><br><div align="center"><br>  <img src="https://demolab.com" alt="GitHub Streak" /><br></div><br><br><div align="center"><br>  <img src="https://vercel.app" alt="Activity Graph" /><br></div><br><br>---<br><br><div align="center"><br>  <img src="https://komarev.com" alt="Profile Views" /><br></div>
+<div align="center"><br>  <h1>Hi 👋, I'm Harsh Vardhan Singh Chauhan</h1><br>  <h3>Robotics Software Developer & B.Tech CSE Graduate</h3><br><br>  <a href="https://git.io/typing-svg"><br>    <svg xmlns="http://w3.org" viewBox="0 0 120 72" width="120" height="72" fill="none">
+  <style>
+    .key-press-1 { animation: press 1.2s infinite ease-in-out; }
+    .key-press-2 { animation: press 1.2s infinite ease-in-out 0.25s; }
+    .key-press-3 { animation: press 1.2s infinite ease-in-out 0.5s; }
+    .cursor-blink { animation: blink 1s step-end infinite; }
+    @keyframes press {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(2px); fill: #6366f1; }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Mini text/chat bubble above keyboard -->
+  <rect x="34" y="4" width="52" height="16" rx="6" fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"/>
+  <line x1="42" y1="12" x2="62" y2="12" stroke="#4f46e5" stroke-width="2" stroke-linecap="round"/>
+  <rect class="cursor-blink" x="65" y="8" width="2" height="8" rx="1" fill="#4f46e5"/>
+
+  <!-- Keyboard body -->
+  <rect x="12" y="26" width="96" height="40" rx="7" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+
+  <!-- Top key row -->
+  <rect class="key-press-1" x="20" y="33" width="10" height="9" rx="2" fill="#475569"/>
+  <rect class="key-press-2" x="34" y="33" width="10" height="9" rx="2" fill="#475569"/>
+  <rect x="48" y="33" width="10" height="9" rx="2" fill="#475569"/>
+  <rect class="key-press-3" x="62" y="33" width="10" height="9" rx="2" fill="#475569"/>
+  <rect x="76" y="33" width="10" height="9" rx="2" fill="#475569"/>
+  <rect x="90" y="33" width="10" height="9" rx="2" fill="#475569"/>
+
+  <!-- Middle key row -->
+  <rect x="24" y="45" width="10" height="9" rx="2" fill="#475569"/>
+  <rect class="key-press-2" x="38" y="45" width="10" height="9" rx="2" fill="#475569"/>
+  <rect class="key-press-1" x="52" y="45" width="10" height="9" rx="2" fill="#475569"/>
+  <rect x="66" y="45" width="10" height="9" rx="2" fill="#475569"/>
+  <rect class="key-press-3" x="80" y="45" width="10" height="9" rx="2" fill="#475569"/>
+
+  <!-- Spacebar -->
+  <rect x="34" y="57" width="52" height="5" rx="2" fill="#64748b"/>
+</svg>  </a><br><br>  <p><br>    <a href="https://www.linkedin.com/in/harshvardhansingh-chauhan16/"><br>      <img src="https://shields.io" alt="LinkedIn" /><br>    </a><br>    <a href="https://leetcode.com/_Harsh_16/"><br>      <img src="https://shields.io" alt="LeetCode" /><br>    </a><br>    <a href="mailto:harshchauhan16032004@gmail.com"><br>      <img src="https://shields.io" alt="Email" /><br>    </a><br>  </p><br></div><br><br>---<br><br>### 👨‍💻 About Me<br><br>I am a **B.Tech Computer Science & Engineering graduate** with **1.5+ years of hands-on experience** building, debugging, and mentoring end-to-end robotics and embedded systems projects. My work bridges low-level hardware integration with modern software engineering.<br><br>- 🤖 **Current Focus:** Autonomous Mobile Robots (AMRs), ROS / ROS 2 navigation pipelines, and sensor-actuator integration.<br>- ⚙️ **Core Strengths:** Production C++ & Python development, Linux environments, microcontrollers (ESP32, Arduino, Raspberry Pi), and Data Structures & Algorithms.<br>- 🎯 **Career Goal:** Targeting **Robotics Software Engineer** and **Graduate Engineer Trainee (GET)** roles in warehouse automation and industrial robotics.<br>- 📫 **Reach me at:** [harshchauhan16032004@gmail.com](mailto:harshchauhan16032004@gmail.com)<br><br>---<br><br>### 🛠️ Tech Stack & Tools<br><br>#### **Languages**<br><p><br>  <img src="https://shields.io" alt="C++" /><br>  <img src="https://shields.io" alt="C" /><br>  <img src="https://shields.io" alt="Python" /><br>  <img src="https://shields.io" alt="JavaScript" /><br>  <img src="https://shields.io" alt="HTML5" /><br>  <img src="https://shields.io" alt="CSS3" /><br></p><br><br>#### **Robotics, Embedded & OS**<br><p><br>  <img src="https://shields.io" alt="ROS" /><br>  <img src="https://shields.io" alt="Linux" /><br>  <img src="https://shields.io" alt="Arduino" /><br>  <img src="https://shields.io" alt="Raspberry Pi" /><br>  <img src="https://shields.io" alt="ESP32" /><br></p><br><br>#### **Developer Tools**<br><p><br>  <img src="https://shields.io" alt="Git" /><br>  <img src="https://shields.io" alt="Docker" /><br>  <img src="https://shields.io" alt="CMake" /><br>  <img src="https://shields.io" alt="VS Code" /><br></p><br><br>---<br><br>### 🚀 Featured Robotics Projects<br>*(Update these placeholders with your actual repository links)*<br><br>- **[Autonomous Mobile Robot (AMR) Navigation](#)** — Simulated a differential-drive robot in Gazebo using ROS 2 Nav2, LiDAR SLAM, and custom C++ obstacle-avoidance nodes.<br>- **[Multi-Sensor Telemetry & Control Pipeline](#)** — Built a real-time hardware-software interface integrating IMU, ultrasonic sensors, and motor drivers over UART/I2C.<br><br>---<br><br>### 📊 GitHub Analytics<br><br><div align="center"><br>  <img height="180" src="https://vercel.app" alt="GitHub Stats" /><br>  <img height="180" src="https://vercel.app" alt="Top Languages" /><br></div><br><br><div align="center"><br>  <img src="https://demolab.com" alt="GitHub Streak" /><br></div><br><br><div align="center"><br>  <img src="https://vercel.app" alt="Activity Graph" /><br></div><br><br>---<br><br><div align="center"><br>  <img src="https://komarev.com" alt="Profile Views" /><br></div>
 
 
 ## 🌐 Socials:

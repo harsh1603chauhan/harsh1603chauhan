@@ -2,7 +2,7 @@
 
 <h1>👋 Hi, I'm Harsh Vardhan Singh Chauhan</h1>
 
-<h3>🤖 Robotics Software Developer | Embedded Systems | Full Stack Developer</h3>
+<h3> Software Developer | Embedded Systems | Full Stack Developer</h3>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Robotics+Systems;Exploring+ROS+%26+Embedded+Systems;Developing+Scalable+Software+Solutions;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
 
